@@ -1,0 +1,2 @@
+Welcome to the pytorch_active_learning wiki!
+- Interactive Model Development - Fait Poms | Stanford MLSys #56 [youtube](https://www.youtube.com/live/-9LbJBzK2HQ?feature=share) | [github](https://github.com/forager-research/forager-server)
